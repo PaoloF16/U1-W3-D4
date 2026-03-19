@@ -1,59 +1,30 @@
- /* =============================== */
-    /* ESTILOS GENERALES DE LA PAGINA */
-    /* =============================== */
 
-    /*
-      En body damos estilos generales:
-      - tipo de letra
-      - color de fondo
-      - espacio exterior
-      - alineacion centrada del texto
-    */
     body {
       font-family: "Open Sans",Arial, sans-serif;
-      background-color: #f4f4f4;
+      background-color: #cf5841;
       margin: 0;
       padding: 20px;
       text-align: center;
     }
 
-    /*
-      Este contenedor principal guarda todo el juego.
-      Usamos un ancho maximo para que no se vea demasiado ancho en pantallas grandes.
-    */
     .contenedor {
       max-width: 1000px;
       margin: 0 auto;
-      background-color: #ffffff;
+      background-color: #f5e9da;
       padding: 20px;
       border: 1px solid #cccccc;
+      box-shadow: 0 0 10px black;
     }
 
-    /*
-      Titulo principal.
-      Solo agregamos separacion inferior.
-    */
     h1 {
       margin-bottom: 10px;
     }
 
-    /*
-      Texto explicativo debajo del titulo.
-    */
     .descripcion {
       margin-bottom: 20px;
       color: #444444;
     }
 
-    /* ====================== */
-    /* ZONA DE LOS CONTROLES  */
-    /* ====================== */
-
-    /*
-      Cada bloque de control se mostrara en linea,
-      uno al lado del otro, usando inline-block.
-      Esto reemplaza flexbox o grid.
-    */
     .controles {
       margin-bottom: 20px;
     }
@@ -65,31 +36,21 @@
       padding: 10px;
     }
 
-    /*
-      Estilos basicos para botones.
-      - padding para espacio interno
-      - borde simple
-      - cursor pointer para indicar que se puede hacer click
-    */
     button {
       padding: 10px 16px;
       margin: 5px;
       border: 1px solid #666666;
-      background-color: #eeeeee;
+      background-color: #cf5841;
+      box-shadow: #333333 2px 2px 0;
       cursor: pointer;
       font-size: 14px;
+      border-radius: 20px;
     }
 
-    /*
-      Efecto al pasar el mouse por encima.
-    */
     button:hover {
       background-color: #dddddd;
     }
 
-    /*
-      Caja donde se muestra el ultimo numero sorteado.
-    */
     .numero-actual {
       display: inline-block;
       min-width: 120px;
@@ -99,27 +60,14 @@
       font-size: 28px;
       font-weight: bold;
     }
-    /* ====================== */
-    /* TABLERO DE LA TOMBOLA  */
-    /* ====================== */
 
-    /*
-      El tablero contiene 90 casillas.
-      Como no usamos grid ni flex, usaremos inline-block en cada casilla.
-      El tamaño de fuente 0 evita espacios extra entre inline-block.
-    */
     .tablero {
       font-size: 0;
       margin-top: 20px;
       margin-bottom: 20px;
     }
 
-    /*
-      Cada bolita/casilla del tablero.
-      - inline-block para que se acomoden en filas
-      - width y height fijos para aspecto cuadrado
-      - line-height igual al alto para centrar el numero verticalmente
-    */
+ 
     .casilla {
       display: inline-block;
       width: 54px;
@@ -134,29 +82,18 @@
       box-sizing: border-box;
     }
 
-    /*
-      Clase que se agrega cuando un numero ya salio sorteado.
-      Cambiamos color de fondo y texto.
-    */
+
     .casilla.salida {
       background-color: #4caf50;
       color: white;
       border-color: #2f7d32;
     }
 
-    /*
-      Clase para resaltar el ultimo numero sacado.
-      Asi el usuario lo identifica rapidamente.
-    */
     .casilla.ultima {
       background-color: #ff9800;
       color: white;
       border-color: #cc7a00;
     }
-
-    /* =============================== */
-    /* LISTA DE NUMEROS YA SORTEADOS   */
-    /* =============================== */
 
     .historial {
       margin-top: 20px;
@@ -174,10 +111,6 @@
       box-sizing: border-box;
     }
 
-    /*
-      Cada numero dentro del historial.
-      Tambien usamos inline-block para que queden ordenados.
-    */
     .numero-historial {
       display: inline-block;
       margin: 4px;

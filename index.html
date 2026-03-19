@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css">
+    <title>Tombola</title>
+</head>
+<body>
+  <div class="contenedor">
+    <h1>Tómbola del 1 al 90</h1>
+
+    <!--
+      Pequeña descripcion para explicar el funcionamiento.
+    -->
+    <p class="descripcion">
+      Press the button to draw a random number between 1 and 90.
+    </p>
+
+    <!--
+      ZONA DE CONTROLES:
+      Incluye botones y la zona donde se ve el ultimo numero sorteado.
+    -->
+    <div class="controles">
+      <div class="bloque-control">
+
+        <button id="btnSortear">Sort number</button>
+
+        <button id="btnReiniciar">Restart</button>
+      </div>
+
+      <div class="bloque-control">
+        <!--
+          Aqui mostramos el ultimo numero que salio.
+          Comienza con guion porque aun no se ha sorteado nada.
+        -->
+        <div class="numero-actual" id="numeroActual">-</div>
+      </div>
+    </div>
+
+    <!--
+      TABLERO:
+      Este contenedor se llenara con JavaScript creando las 90 casillas.
+    -->
+    <div class="tablero" id="tablero"></div>
+
+    <!--
+      HISTORIAL:
+      Aqui veremos todos los numeros que han salido en orden.
+    -->
+    <div class="historial">
+      <h2>Numbers soarted</h2>
+      <div class="lista-numeros" id="listaNumeros">
+        <!--
+          JavaScript agregara aqui cada numero sorteado.
+        -->
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
